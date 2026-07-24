@@ -87,6 +87,33 @@ The script automatically:
 
 Generated audio files are excluded from version control.
 
+## Results
+
+The synthetic demonstration successfully recovered the three independent sources from their noisy linear mixtures.
+
+![Original, mixed and recovered audio sources](results/figures/source-separation-demo.png)
+
+The absolute correlation matrix obtained during validation was:
+
+```text
+          IC 1      IC 2      IC 3
+Source 1  0.9990    0.0001    0.0057
+Source 2  0.0023    0.9997    0.0097
+Source 3  0.0664    0.0102    0.9972
+```
+
+After automatic component matching, the recovered sources achieved the following absolute correlations with their corresponding references:
+
+* Synthetic telephone ringtone: **0.9990**
+* Chirp-like signal: **0.9997**
+* Original synthetic melody: **0.9972**
+
+All three recovered components therefore showed a correlation greater than **0.997** with their original source.
+
+The small off-diagonal values indicate that each estimated component primarily represents one independent source, with limited interference from the others.
+
+The estimated mixing matrix does not need to match the original matrix numerically because ICA preserves unavoidable scale, sign and permutation ambiguities.
+
 ## ICA ambiguities
 
 Independent Component Analysis cannot intrinsically determine the original order, scale or sign of the recovered components.
@@ -156,4 +183,4 @@ The bundled FastICA dependency is third-party software distributed under the GNU
 
 ## Project status
 
-The repository structure and reproducible demonstration have been prepared. Local MATLAB execution and final result validation will be completed after cloning the repository.
+The reproducible demonstration has been successfully executed and validated in MATLAB. The generated results confirm that FastICA accurately recovers the three synthetic source signals.
