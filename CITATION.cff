@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata provided in this file."
+title: "Blind Source Separation of Audio Signals Using FastICA"
+type: software
+
+authors:
+
+* given-names: Miguel
+  family-names: Martín Domínguez
+  affiliation: Universidad de Las Palmas de Gran Canaria
+* given-names: Adriana
+  family-names: Moreno Naranjo
+  affiliation: Universidad de Las Palmas de Gran Canaria
+
+abstract: >-
+MATLAB project for blind source separation of multichannel audio signals
+using Independent Component Analysis and the FastICA algorithm. The
+repository includes a reproducible demonstration with synthetic signals,
+automatic component matching and correlation-based evaluation.
+
+repository-code: "https://github.com/miguel-martindominguez/blind-source-separation-fastica-matlab"
+
+license: GPL-2.0-only
+
+keywords:
+
+* independent component analysis
+* blind source separation
+* FastICA
+* MATLAB
+* audio signal processing
+* biomedical signal processing
