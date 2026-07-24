@@ -1,0 +1,58 @@
+# ============================================================
+# Private audio data
+# ============================================================
+
+data/private/
+sourcevoz.wav
+sourceX.wav
+sourceY.wav
+mezcla_multicanal.wav
+
+
+# ============================================================
+# Generated audio and results
+# ============================================================
+
+results/separated-audio/
+*.mat
+*.fig
+
+
+# ============================================================
+# MATLAB temporary and generated files
+# ============================================================
+
+*.asv
+*.autosave
+*.m~
+*.mex*
+*.mlappinstall
+*.mltbx
+*.slxc
+*.sldd
+*.slxp
+
+slprj/
+codegen/
+work/
+derived/
+simulink_cache.xml
+octave-workspace
+
+
+# ============================================================
+# Operating system files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ============================================================
+# Editor files
+# ============================================================
+
+.vscode/
+.idea/
+*~
