@@ -25,4 +25,4 @@ data/private/
 
 The `data/private/` directory is excluded from version control through the repository's `.gitignore`.
 
-A fully reproducible demonstration using synthetically generated and freely distributable signals will be provided separately.
+A fully reproducible demonstration using synthetically generated and freely distributable signals is included in this repository. Run [`src/run_demo.m`](../src/run_demo.m) in MATLAB to reproduce it without the original teaching recordings.
